@@ -26,7 +26,7 @@ uses. Each row keeps the need in your words.
 
 | …do this | Adopt | Runs on | Cost/month | Tier |
 |---|---|---|---|---|
-| **Publish our public records and show, live, what was posted on time** — minutes, notices, bylaws, policies, with the posting rules next to them and a public "Is it posted?" board | [uvularia](https://github.com/lentago/uvularia) ([records template](https://github.com/lentago/uvularia-records-template); one repository is the whole first rung, a [branded site](https://github.com/lentago/uvularia-site-template) is optional) | Your GitHub + your GitHub Pages | **$0** | Kit ([receipt](https://github.com/lentago/uvularia/blob/main/receipts/2026-10-12-agent-run-rung1.md), [live demo board](https://lentago.github.io/uvularia-demo-records/)) |
+| **Publish our public records and show, live, what was posted on time** — minutes, notices, bylaws, policies, with the posting rules next to them and a public "Is it posted?" board | [uvularia](https://github.com/lentago/uvularia) ([records template](https://github.com/lentago/uvularia-records-template); one repository is the whole [first rung](conventions.md#what-a-rung-is), a [branded site](https://github.com/lentago/uvularia-site-template) is optional) | Your GitHub + your GitHub Pages | **$0** | Kit ([receipt](https://github.com/lentago/uvularia/blob/main/receipts/2026-10-12-agent-run-rung1.md), [live demo board](https://lentago.github.io/uvularia-demo-records/)) |
 
 ## Your machines and logins
 
