@@ -2,7 +2,7 @@
 
 *Every organization and person below is invented. Every product claim is tagged.*
 
-**What this is.** Five made-up organizations, each small enough that one person does the computers, each paying for something built for a company a thousand times their size. For each one: what they pay for today, the night it broke, and the path out in three rungs: this weekend, this quarter, this year. Every step is headed by what it does for the shop, one of the promises on [the map](#the-map), not by the name of a product.
+**What this is.** Five made-up organizations, each small enough that one person does the computers, each paying for something built for a company a thousand times their size. For each one: what they pay for today, the night it broke, and the path out in three [rungs](../conventions.md#what-a-rung-is): this weekend, this quarter, this year. Every step is headed by what it does for the shop, one of the promises on [the map](#the-map), not by the name of a product.
 
 **Why bother.** Salesforce and ServiceNow don't lose these customers to a competitor. They lose them to a volunteer who finally asks, "what are we actually using this for?" These stories are that question, asked five times, with receipts.
 

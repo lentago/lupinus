@@ -9,6 +9,14 @@ integration (the automated checks that run on every change), where secrets go,
 and how to keep your links working. Ten minutes here saves you that same ten
 minutes on every product you adopt.
 
+## What a "rung" is
+
+A **rung** is one working stopping point on a product's adoption ladder. You
+climb one rung at a time, each reached from the one before, and you can stop at
+any rung with a working setup. A product's ladder, where it has one, is in that
+product's `ADOPTION.md`. The [tier registry](tiers.md) says which rungs have a
+recorded receipt.
+
 ## Use the template button, not fork
 
 For anything you will customize — which is nearly everything — take a **template
